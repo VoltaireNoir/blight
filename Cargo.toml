@@ -12,7 +12,7 @@ exclude = ["*.png", "*.jpg", "*.gif", "demo.tape", ".github/workflows"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 [dependencies]
-colored = { version = "2.0.3", optional = true }
+colored = { version = "3", optional = true }
 
 [features]
 default = ["cli"]
